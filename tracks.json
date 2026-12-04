@@ -24,22 +24,16 @@
     "url": "https://open.spotify.com/track/6fVpLIIQaxt8Hh1qOIJNTz"
   },
   {
-    "name": "Segredos e Defeitos",
-    "artist": "Raflow, Caio Luccas, Tz da Coronel",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27331aa4dc7023763007251dbf5",
-    "url": "https://open.spotify.com/track/6K15dHWfoYGav0Ry69TvVO"
-  },
-  {
     "name": "Tudo Vai Dar Certo",
     "artist": "Natiruts, Amani Kush",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c41e9113accd254115b6f433",
     "url": "https://open.spotify.com/track/6B8pYtoS3XHrc821hExWf6"
   },
   {
-    "name": "Seja Bem-Vinda",
-    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
-    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
+    "name": "Segredos e Defeitos",
+    "artist": "Raflow, Caio Luccas, Tz da Coronel",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27331aa4dc7023763007251dbf5",
+    "url": "https://open.spotify.com/track/6K15dHWfoYGav0Ry69TvVO"
   },
   {
     "name": "PAGÃO",
@@ -48,15 +42,21 @@
     "url": "https://open.spotify.com/track/4RGWaNjG7K8CNWbGJi7h1p"
   },
   {
+    "name": "Seja Bem-Vinda",
+    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
+    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
+  },
+  {
+    "name": "PARTY",
+    "artist": "Alee, Qualywav1, saboya, Anezzi, Klisman, Del Jay",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
+    "url": "https://open.spotify.com/track/4Q0j8IUJaSxNROmna9IWWX"
+  },
+  {
     "name": "Pai Nosso - Ao Vivo",
     "artist": "Padre Marcelo Rossi",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730e07fdc18099292df5dad9c6",
     "url": "https://open.spotify.com/track/3xArlyFGlFLjPCSivTD6ce"
-  },
-  {
-    "name": "Apesar De Você",
-    "artist": "Chico Buarque, MPB4, Quarteto Em Cy",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273175c5e58d396b45c4f637deb",
-    "url": "https://open.spotify.com/track/2GAFZG9Z7UGS1iMm4Idrnr"
   }
 ]
