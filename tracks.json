@@ -12,16 +12,16 @@
     "url": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5"
   },
   {
-    "name": "Veterano",
-    "artist": "Lipinho Oficial, Vinicin, Surfista, Ryuchi, Ian Durso, JVMVO",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f289235144bb0f83e9f65c9a",
-    "url": "https://open.spotify.com/track/3c3JcAioFbRXXWQwkdfmZH"
-  },
-  {
     "name": "TUDUBOM SESSIONS 3 - SE ELA SOUBESSE / MELHOR AGORA / SRTA SEXO & AFINS",
     "artist": "Tudubom, Mãolee, Daniel Shadow, Filipe Ret, Erik Skratch, Ramozin",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b9bd5c0a5a5a928be56448",
     "url": "https://open.spotify.com/track/6fVpLIIQaxt8Hh1qOIJNTz"
+  },
+  {
+    "name": "Veterano",
+    "artist": "Lipinho Oficial, Vinicin, Surfista, Ryuchi, Ian Durso, JVMVO",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f289235144bb0f83e9f65c9a",
+    "url": "https://open.spotify.com/track/3c3JcAioFbRXXWQwkdfmZH"
   },
   {
     "name": "Tudo Vai Dar Certo",
@@ -30,16 +30,16 @@
     "url": "https://open.spotify.com/track/6B8pYtoS3XHrc821hExWf6"
   },
   {
-    "name": "Segredos e Defeitos",
-    "artist": "Raflow, Caio Luccas, Tz da Coronel",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27331aa4dc7023763007251dbf5",
-    "url": "https://open.spotify.com/track/6K15dHWfoYGav0Ry69TvVO"
-  },
-  {
     "name": "Seja Bem-Vinda",
     "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
     "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
+  },
+  {
+    "name": "Segredos e Defeitos",
+    "artist": "Raflow, Caio Luccas, Tz da Coronel",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27331aa4dc7023763007251dbf5",
+    "url": "https://open.spotify.com/track/6K15dHWfoYGav0Ry69TvVO"
   },
   {
     "name": "PAGÃO",
@@ -48,15 +48,15 @@
     "url": "https://open.spotify.com/track/4RGWaNjG7K8CNWbGJi7h1p"
   },
   {
+    "name": "OK, TABOM!",
+    "artist": "Supernova Ent, Niink, NandaTsunami, Veigh, G.A, Ghard",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b828b3291b7d5858af0484",
+    "url": "https://open.spotify.com/track/12FDCrcf3SX39vqOF0Nroa"
+  },
+  {
     "name": "PARTY",
     "artist": "Alee, Qualywav1, saboya, Anezzi, Klisman, Del Jay",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273eb021b18fcead1189954756d",
     "url": "https://open.spotify.com/track/4Q0j8IUJaSxNROmna9IWWX"
-  },
-  {
-    "name": "Pai Nosso - Ao Vivo",
-    "artist": "Padre Marcelo Rossi",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2730e07fdc18099292df5dad9c6",
-    "url": "https://open.spotify.com/track/3xArlyFGlFLjPCSivTD6ce"
   }
 ]
