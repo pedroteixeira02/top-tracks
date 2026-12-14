@@ -18,6 +18,12 @@
     "url": "https://open.spotify.com/track/60gmGjgh248Elj8xTMdJsA"
   },
   {
+    "name": "Seja Bem-Vinda",
+    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
+    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
+  },
+  {
     "name": "OK, TABOM!",
     "artist": "Supernova Ent, Niink, NandaTsunami, Veigh, G.A, Ghard",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b828b3291b7d5858af0484",
@@ -28,12 +34,6 @@
     "artist": "Natiruts, Amani Kush",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c41e9113accd254115b6f433",
     "url": "https://open.spotify.com/track/6B8pYtoS3XHrc821hExWf6"
-  },
-  {
-    "name": "Seja Bem-Vinda",
-    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
-    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
   },
   {
     "name": "ÚLTIMA VEZ",
@@ -54,9 +54,9 @@
     "url": "https://open.spotify.com/track/3c3JcAioFbRXXWQwkdfmZH"
   },
   {
-    "name": "DESFILE BÉLICO",
-    "artist": "TOKIODK, Pietro Zucaratto",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736ceceddd7d35d246007bb4c8",
-    "url": "https://open.spotify.com/track/5zghRet0cSO1q8HW5KOrr5"
+    "name": "Quero Paz",
+    "artist": "Filipe Ret, Dallass",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736209f699ea54437203f419d7",
+    "url": "https://open.spotify.com/track/2jtg6PA6LmQQa7fS0a7MbF"
   }
 ]
