@@ -1,11 +1,5 @@
 [
   {
-    "name": "A.N.A.R.C.O.S.",
-    "artist": "Filipe Ret, Rick Beatz",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
-    "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
-  },
-  {
     "name": "TUDUBOM SESSIONS 3 - SE ELA SOUBESSE / MELHOR AGORA / SRTA SEXO & AFINS",
     "artist": "Tudubom, Mãolee, Daniel Shadow, Filipe Ret, Erik Skratch, Ramozin",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b9bd5c0a5a5a928be56448",
@@ -16,6 +10,12 @@
     "artist": "Amy Winehouse",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273eb58cc91f740bda393b88b34",
     "url": "https://open.spotify.com/track/60gmGjgh248Elj8xTMdJsA"
+  },
+  {
+    "name": "A.N.A.R.C.O.S.",
+    "artist": "Filipe Ret, Rick Beatz",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
+    "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
   },
   {
     "name": "Seja Bem-Vinda",
@@ -42,12 +42,6 @@
     "url": "https://open.spotify.com/track/7F2ZR42zJapZm5qTFsDiWs"
   },
   {
-    "name": "PAGÃO",
-    "artist": "Alee, Klisman, Neckklace",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375c6b03cfce76a5e7abeba8a",
-    "url": "https://open.spotify.com/track/4RGWaNjG7K8CNWbGJi7h1p"
-  },
-  {
     "name": "Veterano",
     "artist": "Lipinho Oficial, Vinicin, Surfista, Ryuchi, Ian Durso, JVMVO",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273f289235144bb0f83e9f65c9a",
@@ -58,5 +52,11 @@
     "artist": "Filipe Ret, Dallass",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736209f699ea54437203f419d7",
     "url": "https://open.spotify.com/track/2jtg6PA6LmQQa7fS0a7MbF"
+  },
+  {
+    "name": "PAGÃO",
+    "artist": "Alee, Klisman, Neckklace",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375c6b03cfce76a5e7abeba8a",
+    "url": "https://open.spotify.com/track/4RGWaNjG7K8CNWbGJi7h1p"
   }
 ]
