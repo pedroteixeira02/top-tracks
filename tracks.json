@@ -12,22 +12,16 @@
     "url": "https://open.spotify.com/track/60gmGjgh248Elj8xTMdJsA"
   },
   {
-    "name": "Seja Bem-Vinda",
-    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
-    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
-  },
-  {
     "name": "OK, TABOM!",
     "artist": "Supernova Ent, Niink, NandaTsunami, Veigh, G.A, Ghard",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b828b3291b7d5858af0484",
     "url": "https://open.spotify.com/track/12FDCrcf3SX39vqOF0Nroa"
   },
   {
-    "name": "A.N.A.R.C.O.S.",
-    "artist": "Filipe Ret, Rick Beatz",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
-    "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
+    "name": "Seja Bem-Vinda",
+    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
+    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
   },
   {
     "name": "Tudo Vai Dar Certo",
@@ -42,21 +36,27 @@
     "url": "https://open.spotify.com/track/7F2ZR42zJapZm5qTFsDiWs"
   },
   {
+    "name": "A.N.A.R.C.O.S.",
+    "artist": "Filipe Ret, Rick Beatz",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
+    "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
+  },
+  {
     "name": "PAGÃO",
     "artist": "Alee, Klisman, Neckklace",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375c6b03cfce76a5e7abeba8a",
     "url": "https://open.spotify.com/track/4RGWaNjG7K8CNWbGJi7h1p"
   },
   {
+    "name": "EDUARDA",
+    "artist": "Alee, Klisman, Jimyy",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+    "url": "https://open.spotify.com/track/3hn5JUIqBMIy8REz6WeiNH"
+  },
+  {
     "name": "A Meu Favor",
     "artist": "Filipe Ret, Kayuá, Dallass, Honaiser",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273fab41c3357f00f3664b007e7",
     "url": "https://open.spotify.com/track/3aOnJBwzo1DVQmIJwgj8Au"
-  },
-  {
-    "name": "Quero Paz",
-    "artist": "Filipe Ret, Dallass",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736209f699ea54437203f419d7",
-    "url": "https://open.spotify.com/track/2jtg6PA6LmQQa7fS0a7MbF"
   }
 ]
