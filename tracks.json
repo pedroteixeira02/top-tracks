@@ -18,12 +18,6 @@
     "url": "https://open.spotify.com/track/12FDCrcf3SX39vqOF0Nroa"
   },
   {
-    "name": "Seja Bem-Vinda",
-    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
-    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
-  },
-  {
     "name": "Tudo Vai Dar Certo",
     "artist": "Natiruts, Amani Kush",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c41e9113accd254115b6f433",
@@ -40,6 +34,12 @@
     "artist": "Filipe Ret, Rick Beatz",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
     "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
+  },
+  {
+    "name": "Seja Bem-Vinda",
+    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
+    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
   },
   {
     "name": "PAGÃO",
