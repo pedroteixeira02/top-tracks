@@ -30,18 +30,6 @@
     "url": "https://open.spotify.com/track/7F2ZR42zJapZm5qTFsDiWs"
   },
   {
-    "name": "A.N.A.R.C.O.S.",
-    "artist": "Filipe Ret, Rick Beatz",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
-    "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
-  },
-  {
-    "name": "Seja Bem-Vinda",
-    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
-    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
-  },
-  {
     "name": "PAGÃO",
     "artist": "Alee, Klisman, Neckklace",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27375c6b03cfce76a5e7abeba8a",
@@ -52,6 +40,18 @@
     "artist": "Alee, Klisman, Jimyy",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
     "url": "https://open.spotify.com/track/3hn5JUIqBMIy8REz6WeiNH"
+  },
+  {
+    "name": "A.N.A.R.C.O.S.",
+    "artist": "Filipe Ret, Rick Beatz",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b2736f2db6d8d60dd40c59be1a6b",
+    "url": "https://open.spotify.com/track/6P6lYa7gRYBFMvKjNeM1hL"
+  },
+  {
+    "name": "Seja Bem-Vinda",
+    "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
+    "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
   },
   {
     "name": "A Meu Favor",
