@@ -1,15 +1,15 @@
 [
   {
-    "name": "TUDUBOM SESSIONS 3 - SE ELA SOUBESSE / MELHOR AGORA / SRTA SEXO & AFINS",
-    "artist": "Tudubom, Mãolee, Daniel Shadow, Filipe Ret, Erik Skratch, Ramozin",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b9bd5c0a5a5a928be56448",
-    "url": "https://open.spotify.com/track/6fVpLIIQaxt8Hh1qOIJNTz"
-  },
-  {
     "name": "Back To Black",
     "artist": "Amy Winehouse",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273eb58cc91f740bda393b88b34",
     "url": "https://open.spotify.com/track/60gmGjgh248Elj8xTMdJsA"
+  },
+  {
+    "name": "TUDUBOM SESSIONS 3 - SE ELA SOUBESSE / MELHOR AGORA / SRTA SEXO & AFINS",
+    "artist": "Tudubom, Mãolee, Daniel Shadow, Filipe Ret, Erik Skratch, Ramozin",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b27357b9bd5c0a5a5a928be56448",
+    "url": "https://open.spotify.com/track/6fVpLIIQaxt8Hh1qOIJNTz"
   },
   {
     "name": "OK, TABOM!",
@@ -24,16 +24,10 @@
     "url": "https://open.spotify.com/track/7F2ZR42zJapZm5qTFsDiWs"
   },
   {
-    "name": "Tudo Vai Dar Certo",
-    "artist": "Natiruts, Amani Kush",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273c41e9113accd254115b6f433",
-    "url": "https://open.spotify.com/track/6B8pYtoS3XHrc821hExWf6"
-  },
-  {
-    "name": "EDUARDA",
-    "artist": "Alee, Klisman, Jimyy",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
-    "url": "https://open.spotify.com/track/3hn5JUIqBMIy8REz6WeiNH"
+    "name": "Taxi Drive",
+    "artist": "Xamã, Bagua Records, CMK, Major RD",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b4b73f590cecc16d9a1a8c47",
+    "url": "https://open.spotify.com/track/0GjeAmrsQQuyc5UOguhSkj"
   },
   {
     "name": "PAGÃO",
@@ -42,10 +36,10 @@
     "url": "https://open.spotify.com/track/4RGWaNjG7K8CNWbGJi7h1p"
   },
   {
-    "name": "Taxi Drive",
-    "artist": "Xamã, Bagua Records, CMK, Major RD",
-    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b4b73f590cecc16d9a1a8c47",
-    "url": "https://open.spotify.com/track/0GjeAmrsQQuyc5UOguhSkj"
+    "name": "EDUARDA",
+    "artist": "Alee, Klisman, Jimyy",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273ff2978d9b1bad290df2ba589",
+    "url": "https://open.spotify.com/track/3hn5JUIqBMIy8REz6WeiNH"
   },
   {
     "name": "A Meu Favor",
@@ -58,5 +52,11 @@
     "artist": "Niink, Veigh, Supernova Ent, Nagalli, Bvga Beatz, Toledo, Galdino, Honaiser",
     "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b41d758a518e0ed7b9ac8438",
     "url": "https://open.spotify.com/track/7pmLik6qMsjV32hTn7hogB"
+  },
+  {
+    "name": "Pulp Fiction",
+    "artist": "Xamã, Bagua Records, Agnes Nunes",
+    "albumImageUrl": "https://i.scdn.co/image/ab67616d0000b273b4b73f590cecc16d9a1a8c47",
+    "url": "https://open.spotify.com/track/3qWhsyqRmkm8Q4Qjv2MLCS"
   }
 ]
